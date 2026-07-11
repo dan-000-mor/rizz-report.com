@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rizz Report — Сайт на реконструкции</title>
+    <!-- Подключаем современный шрифт для новостного/трендового сайта -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0f0f11;
+            --text-color: #f8f9fa;
+            --accent-color: #e63946; /* Акцентный красный цвет новостных ресурсов */
+            --text-muted: #888888;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        /* Шапка */
+        header {
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            background-color: #141417;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-color);
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        /* Основной контент (Заглушка) */
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .icon {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            color: var(--accent-color);
+            animation: pulse 2s infinite;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        p.subtitle {
+            font-size: 1.25rem;
+            max-width: 650px;
+            margin-bottom: 2rem;
+            color: var(--text-muted);
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.05); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        /* Подвал с правилами сайта */
+        footer {
+            background-color: #080809;
+            padding: 3rem 2rem;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .footer-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .footer-content p {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-bottom {
+            margin-top: 2rem;
+            font-weight: 600;
+            color: #bbbbbb;
+            font-size: 0.95rem;
+        }
+        
+        .footer-bottom span {
+            color: var(--accent-color);
+        }
+
+        /* Адаптивность для мобильных устройств */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            p.subtitle { font-size: 1.05rem; }
+            .logo { font-size: 2rem; }
+            footer { padding: 2rem 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Rizz<span>Report</span></div>
+    </header>
+
+    <main>
+        <div class="icon">🛠️</div>
+        <h1>Сайт на реконструкции</h1>
+        <p class="subtitle">Мы обновляем платформу, чтобы сделать ваш ежедневный источник самых горячих новостей, трендов и инсайтов еще лучше и быстрее. Скоро мы вернемся онлайн!</p>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+          
+            <div class="footer-bottom">
+                Rizz Report 2026 © Все права защищены | <span>info@rizz-report.com</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
